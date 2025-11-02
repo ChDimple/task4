@@ -1,0 +1,129 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f7f7f7;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #0077ff;
+  color: white;
+}
+
+header nav {
+  margin-top: 10px;
+}
+
+header nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 30px 10%;
+  background: white;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #0077ff;
+  border-bottom: 2px solid #0077ff;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* To-Do List */
+.todo input {
+  padding: 6px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+.todo button {
+  padding: 6px 10px;
+  border: none;
+  background: #0077ff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.todo ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+.todo li {
+  background: #eef3ff;
+  margin-top: 5px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+}
+.todo li button {
+  background: crimson;
+  border: none;
+  color: white;
+  border-radius: 3px;
+  padding: 3px 7px;
+  cursor: pointer;
+}
+
+/* Product Listing */
+.product-listing select {
+  padding: 5px;
+  border-radius: 4px;
+}
+#products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-top: 15px;
+}
+.product-card {
+  background: #eef3ff;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+/* Contact */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+input, textarea {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+button[type="submit"] {
+  background: #0077ff;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #0077ff;
+  color: white;
+  padding: 10px;
+  margin-top: 30px;
+}
